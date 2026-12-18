@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>섭팝 SubPop · 내릴 역을 놓치지 않는 지하철 알림</title>
+<meta name="description" content="내릴 역을 놓치지 않게, 화면 위에 떠 있는 지하철 노선도와 도착 알림">
+<meta property="og:title" content="섭팝 SubPop"><meta property="og:description" content="내릴 역을 놓치지 않게, 화면 위에 떠 있는 지하철 노선도와 도착 알림"><meta property="og:image" content="assets/hero1.jpg">
+<link rel="icon" href="assets/favicon.png">
+<style>
+:root{--ink:#14161B;--mute:#5F6673;--card:#F4F6F8;--red:#D9480F;--yel:#FFF176}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","NanumGothic",sans-serif;color:var(--ink);line-height:1.65;word-break:keep-all}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{background:linear-gradient(135deg,#14161B,#232833);color:#fff;padding:56px 0 64px}
+.brand{display:flex;align-items:center;gap:14px;font-weight:800;font-size:24px}.brand img{width:56px;height:56px}
+header h1{font-size:clamp(32px,5vw,56px);line-height:1.25;margin:34px 0 14px;letter-spacing:-1px}header h1 em{font-style:normal;color:var(--yel)}
+header p.lead{font-size:19px;color:#C9CED6;max-width:760px;margin:0}
+.badge{display:inline-block;margin-top:24px;padding:10px 18px;border-radius:999px;background:#2A2F38;font-size:15px;color:#EEF0F4}
+.stripe{display:flex;height:8px}.stripe i{flex:1}
+.btns{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:12px 20px;border-radius:12px;background:var(--red);color:#fff;text-decoration:none;font-weight:700}.btn.g{background:#2A2F38}
+section{padding:56px 0}section:nth-child(even){background:#FAFBFC}
+h2{font-size:30px;margin:0 0 8px}.kick{color:var(--red);font-weight:800;font-size:14px;letter-spacing:1px}
+.grid{display:grid;gap:16px;margin-top:22px}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border-radius:16px;padding:22px}.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:#333842}
+.card>i{display:block;width:34px;height:6px;border-radius:3px;margin-bottom:14px}
+.prob{border-left:6px solid var(--red)}.prob:nth-child(2){border-left-color:#0090D2}
+.card ul,.card ol{margin:0;padding-left:20px}
+.hero img{width:100%;border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.18);margin-top:22px}
+.shots{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:24px}.shots figure{margin:0;text-align:center;width:260px}
+.shots img{width:100%;border-radius:18px;border:6px solid #111;background:#111}.shots figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.flow span{background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700}.flow span.r{background:var(--red)}
+.eff b{font-size:30px;color:var(--red)}
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:22px}.step span{display:block;width:18px;height:18px;border-radius:50%;background:var(--ink)}.step:first-child span{background:var(--red)}.step h4{margin:10px 0 4px}.step p{margin:0;color:var(--mute)}
+table{width:100%;border-collapse:collapse;margin-top:24px}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #E3E6EB}th{width:130px;background:var(--card)}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:20px}.dl a{display:block;padding:16px;border-radius:14px;background:var(--card);text-decoration:none;color:var(--ink);font-weight:700}.dl a small{display:block;color:var(--mute);font-weight:400}
+footer{background:#14161B;color:#A0A7B4;font-size:13px;padding:28px 0}footer a{color:#C9CED6}
+</style></head><body>
+<header><div class="wrap">
+<div class="brand"><img src="assets/logo.png" alt="섭팝 로고">섭팝 <span style="color:#FF9A4D">SubPop</span></div>
+<h1>만원 지하철에서도<br><em>내릴 역</em>, 미리 알려 드려요</h1>
+<p class="lead">섭팝(SubPop)은 출발역과 도착역만 고르면, 다른 앱을 쓰는 동안에도 화면 위에 작은 노선 띠를 띄워 지금 위치와 남은 역을 보여 주고, 갈아탈 역과 내릴 역에 가까워지면 소리·진동·화면으로 미리 알려 주는 Android 앱입니다.</p>
+<div class="badge">🚧 개발 단계 (Android 앱 시제품 완성, 실사용 테스트 중) · 개발 완료 후 Google Play 스토어 출시 예정</div>
+<div class="btns"><a class="btn" href="docs/SubPop_intro.pdf">소개서 PDF 보기</a><a class="btn g" href="#download">자료 내려받기</a></div>
+</div></header><div class="stripe"><i style="background:#0052A4"></i><i style="background:#00A84D"></i><i style="background:#EF7C1C"></i><i style="background:#00A5DE"></i><i style="background:#996CAC"></i><i style="background:#CD7C2F"></i><i style="background:#747F00"></i><i style="background:#E6186C"></i><i style="background:#BDB092"></i><i style="background:#0090D2"></i><i style="background:#77C4A3"></i><i style="background:#F5A200"></i><i style="background:#D4003B"></i><i style="background:#9A6292"></i></div>
+<section class="hero"><div class="wrap"><div class="kick">대표 화면</div><h2>한눈에 보는 섭팝</h2>
+<img src="assets/hero1.jpg" alt="대표 화면 1: 화면 위 노선도와 도착 알림"><img src="assets/hero2.jpg" alt="대표 화면 2: 경로 선택과 전체 노선도"></div></section>
+<section><div class="wrap"><div class="kick">왜 필요한가요</div><h2>내릴 역, 이렇게 놓치고 있습니다</h2><div class="grid g2"><div class="card prob"><h3>출퇴근 직장인</h3><ul><li>매일 아침저녁 만원 지하철에서 사람들 사이에 끼어 있으면 역 이름 표지판과 안내 화면이 잘 보이지 않습니다.</li><li>안내 방송은 소음에 묻히기 쉽고, 이어폰을 끼고 있으면 놓치기 쉽습니다.</li><li>휴대폰으로 다른 앱(뉴스, 메신저, 영상)을 보다 보면 지금 몇 번째 역인지 잊고 내릴 역을 지나치곤 합니다.</li></ul></div><div class="card prob"><h3>한국을 찾는 외국인 여행객</h3><ul><li>한국을 찾는 외국인 여행객이 늘면서, 처음 타 보는 수도권 지하철의 복잡한 환승과 한글 역 이름이 큰 어려움이 됩니다.</li><li>어느 역에서 갈아타고, 어느 역에서 내려야 하는지 미리 알기 어렵고, 노선도를 계속 확인하기도 번거롭습니다.</li><li>앱 화면을 계속 켜 두기 어려운 여행 중에도, 내릴 때가 되면 알아서 알려 주는 안내가 필요합니다.</li></ul></div></div></div></section>
+<section><div class="wrap"><div class="kick">주요 기능</div><h2>무엇을 할 수 있나요</h2><div class="grid g4"><div class="card"><i style="background:#0052A4"></i><h3>화면 위에 떠 있는 노선도</h3><p>다른 앱을 쓰는 중에도 지금 역, 다음 역, 남은 역 수가 늘 보입니다. 한 줄로 접거나 크게 펼칠 수 있습니다.</p></div><div class="card"><i style="background:#00A84D"></i><h3>도착 전·도착 알림</h3><p>환승역과 도착역 한 정거장 전, 그리고 도착했을 때 소리·진동·알림으로 알려 줍니다. 원하면 2~5정거장 전 알림도 켤 수 있습니다.</p></div><div class="card"><i style="background:#EF7C1C"></i><h3>추천 경로 + 나만의 경로</h3><p>가장 빠른 길, 환승이 적은 길 등 여러 추천 경로를 총 소요 시간과 함께 보여 줍니다. 원하는 경로가 없으면 경유역을 직접 넣어 나만의 경로를 만들 수 있습니다.</p></div><div class="card"><i style="background:#00A5DE"></i><h3>즐겨찾기</h3><p>자주 다니는 출퇴근 경로를 고른 경로 그대로 저장해 한 번에 불러옵니다.</p></div><div class="card"><i style="background:#996CAC"></i><h3>실시간 열차 위치로 정확하게</h3><p>서울시 실시간 열차 위치정보로 내가 탄 열차를 찾아 그 열차의 위치를 따라가고, GPS와 비교해 위치를 바로잡습니다.</p></div><div class="card"><i style="background:#CD7C2F"></i><h3>외국어 지원</h3><p>한국어, 영어, 일본어, 중국어 화면을 제공하고, 외국어 화면에서는 역 이름을 영어로 보여 줍니다. 영어로 역을 검색할 수도 있습니다.</p></div><div class="card"><i style="background:#747F00"></i><h3>수도권 전체 노선도</h3><p>1~9호선, 공항철도, 신분당선, 수인분당선, GTX-A, 인천 1·2호선, 경전철 등 수도권 24개 노선을 실제 위치대로 보여 줍니다.</p></div><div class="card"><i style="background:#E6186C"></i><h3>역에 도착하면 앱 열기</h3><p>특정 역에 도착하면 미리 정해 둔 앱(예: 커피 주문 앱)을 자동으로 열어 줍니다.</p></div></div>
+<div class="shots"><figure><img src="assets/overlay.jpg" alt="화면 위 노선 띠"><figcaption>화면 위 노선 띠</figcaption></figure><figure><img src="assets/setup.jpg" alt="경로 선택"><figcaption>경로 선택 · 경유역</figcaption></figure><figure><img src="assets/fullmap.jpg" alt="전체 노선도"><figcaption>전체 노선도</figcaption></figure></div>
+<p style="text-align:center;color:var(--mute);font-size:13px">개발 중 화면입니다. 출시 버전과 다를 수 있습니다.</p></div></section>
+<section><div class="wrap"><div class="kick">사용 장면</div><h2>이렇게 씁니다</h2><div class="grid g2"><div class="card"><h3>직장인 김OO 씨의 출근길</h3><ol><li>즐겨찾기에서 &#x27;성복 → 강남&#x27;을 누르고 탑승 시작을 누릅니다.</li><li>만원 지하철 안에서 메신저와 뉴스를 보는 동안에도 화면 위 노선 띠에 &#x27;지금 판교 → 다음 청계산입구&#x27;가 보입니다.</li><li>강남 한 정거장 전에 진동과 함께 &#x27;다음 역에서 내리세요&#x27; 알림이 오고, 사람들 사이로 출입문 쪽으로 미리 이동합니다.</li></ol></div><div class="card"><h3>여행객 Emma의 공항 가는 길</h3><ol><li>영어 화면에서 &#x27;Hongik&#x27;을 입력해 홍대입구를, &#x27;Airport&#x27;로 인천공항2터미널을 고릅니다.</li><li>추천 경로 중 환승 없는 공항철도 경로를 골라 시작합니다.</li><li>관광 정보를 찾아보는 동안에도 남은 역이 보이고, 도착 전에 영어 알림으로 내릴 역을 알려 줍니다.</li></ol></div></div></div></section>
+<section><div class="wrap"><div class="kick">공공데이터 활용</div><h2>서울시 실시간 열차 위치정보 활용 방식</h2>
+<div class="flow"><span>탑승 시작</span><span>같은 방향 열차 찾기</span><span>열차 번호 고정</span><span class="r">열차 위치 표시</span><span>GPS와 비교·보정</span></div><ul><li>사용 API: 서울시 지하철 실시간 열차 위치정보 (서울 열린데이터광장 OA-12601, realtimePosition)</li><li>탑승을 시작하면 출발역 근처에서 같은 방향으로 오는 열차를 찾아 열차 번호를 고정합니다.</li><li>탑승 중에는 그 노선의 열차 위치를 주기적으로 받아 내가 탄 열차의 현재 역을 표시합니다.</li><li>GPS 위치와 비교해 300m 넘게 차이가 나면 다른 열차로 판단하고 위치를 다시 잡습니다.</li><li>API 응답이 없을 때는 역 사이 거리로 계산한 예상 시간으로 위치를 이어서 보여 줍니다.</li><li>호출 절약: 한 번 호출로 노선 전체 열차 위치를 받으므로, 탑승 중인 노선만, 필요한 때만 호출합니다.</li><li>출시 후에는 중계 서버가 노선별로 한 번만 호출하고 여러 사용자에게 나눠 주는 방식으로, 사용자 수가 늘어도 API 호출 수가 크게 늘지 않게 운영할 계획입니다.</li></ul></div></section>
+<section><div class="wrap"><div class="kick">기대 효과</div><h2>무엇이 좋아지나요</h2><div class="grid g2"><div class="card eff"><b>01</b><p>내릴 역을 지나쳐 되돌아가는 시간과 불편을 줄여 출퇴근 스트레스를 덜어 줍니다.</p></div><div class="card eff"><b>02</b><p>외국인 여행객이 한국 지하철을 쉽고 안심하고 이용할 수 있게 도와 관광 편의를 높입니다.</p></div><div class="card eff"><b>03</b><p>서울시 공공데이터(실시간 열차 위치)를 시민과 여행객이 매일 쓰는 서비스로 연결하는 활용 사례가 됩니다.</p></div><div class="card eff"><b>04</b><p>정확한 실시간 정보 덕분에 &#x27;지금 어디쯤인지&#x27; 불안해하지 않고 이동 시간을 다른 일에 쓸 수 있습니다.</p></div></div></div></section>
+<section><div class="wrap"><div class="kick">로드맵</div><h2>개발 현황과 계획</h2><div class="road"><div class="step"><span></span><h4>현재 (2026년 12월)</h4><p>Android 시제품 완성, 실제 출퇴근 구간에서 테스트 중</p></div><div class="step"><span></span><h4>다음 단계</h4><p>호출 최적화, 중계 서버 구축, 접근성·디자인 다듬기</p></div><div class="step"><span></span><h4>출시</h4><p>개발 완료 후 Google Play 스토어 등록</p></div><div class="step"><span></span><h4>이후</h4><p>사용자 의견 반영, 지원 언어와 기능 확대</p></div></div><table><tr><th>플랫폼</th><td>Android (Kotlin), Android 8.0 이상</td></tr><tr><th>데이터</th><td>서울시 실시간 열차 위치정보 API, OpenStreetMap 역 좌표 (ODbL, 출처 표시)</td></tr><tr><th>위치</th><td>실시간 열차 위치 + GPS 보정 + 역 사이 예상 시간</td></tr><tr><th>개인정보</th><td>위치 정보는 휴대폰 안에서만 쓰고 서버로 보내지 않습니다.</td></tr></table></div></section>
+<section id="download"><div class="wrap"><div class="kick">자료</div><h2>소개 자료 내려받기</h2><div class="dl">
+<a href="docs/SubPop_intro.pdf">PDF<small>소개서 (4쪽)</small></a><a href="docs/SubPop_intro.pptx">PowerPoint<small>발표 자료 (10장)</small></a><a href="docs/SubPop_intro.docx">Word<small>소개서</small></a><a href="docs/SubPop_intro.hwpx">한글 (HWPX)<small>소개서</small></a><a href="assets/logo.png">로고<small>PNG 1024px</small></a><a href="assets/logo_wordmark.png">로고 (가로형)<small>PNG</small></a></div></div></section>
+<footer><div class="wrap">© 2026 섭팝 SubPop · 데이터: 서울 열린데이터광장 「서울시 지하철 실시간 열차 위치정보」 · 역 좌표 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) · <a href="privacy.html">개인정보처리방침 (Privacy Policy)</a></div></footer>
+</body></html>
